@@ -41,6 +41,6 @@ sync:go().
 * git stash
 * git pull
 * git stash apply
-* rebar3 shell --setcookie test --sname auth
+* rebar3 shell --setcookie test --sname reaper
 
 
